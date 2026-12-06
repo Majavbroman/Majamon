@@ -12,7 +12,6 @@ Current functional parts of the software:
  - Can start a battle to see that speed order calculations work and ability switch in effects are applied
 
 WIP:
- - Showing sprite of the Pokemon in battle
  - Functional moves with Primary and Secondary effects
  - In battle turns, where the user can pick moves for all the Pokemon on the field and see the right order of events happening
  - Damaging, Healing and Fainting Pokemon on the field, making for a fully functional battle
