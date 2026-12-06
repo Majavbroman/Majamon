@@ -43,4 +43,5 @@ WIP:
 |     Implementing calculation of speed order                                    |     1.5                            |
 |     Implementing first test of effects and speed order in play                 |     2                              |
 |     Making readme                                                              |     0.5                            |
-|     **All**                                                                    |     **27.25**                      |
+|     Making Graphical Prototype                                                 |     2                              |
+|     **All**                                                                    |     **29.25**                      |
