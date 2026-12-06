@@ -26,7 +26,7 @@ public class BattlePokemon{
 
   public (uint statValue, float modifier) GetStat(PokemonStat stat){
     if (!_stats.TryGetValue(stat, out var value)) return (1,0);
-    if (!StatModifiers.TryGetValue(stat, out var mod)) return (value, 0);
+    if (!StatModifiers.TryGetValue(stat, out var mod)) return (value, 1);
 
     float modMult;
     switch (stat){

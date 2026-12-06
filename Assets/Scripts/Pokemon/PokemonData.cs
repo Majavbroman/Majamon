@@ -29,6 +29,8 @@ public class PokemonData : ScriptableObject{
   public PokemonAbility AbilityTwo;
   public PokemonAbility HiddenAbility;
 
+  public Sprite Sprite;
+
   [SerializeField] public Dictionary<PokemonStat, byte> BaseStats = new Dictionary<PokemonStat, byte>{
     {PokemonStat.Health, 1},
     {PokemonStat.Attack, 1},

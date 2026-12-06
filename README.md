@@ -2,8 +2,8 @@
 
 ## Idea behind the project
 The purpose of this project is to work towards creating a Pokemon Battle Simulator. A battle simulator already exists in Pokemon Showdown, however, this project is focused on giving the user
-the tools to create their own Pokemon, and test their ideas. This is also known as Theorymonning in the community. This means that all implementations are mostly focused on the long term
-favoring modularity and and customizable components above quick functionality.
+the tools to create their own Pokemon, and test their ideas. This is also known as Theorymonning in the community. This means that all implementations are mostly focused on the long term,
+favoring modularity and customizable components above lone functionalities.
 
 Current functional parts of the software:
  - Can create custom Pokemon via ScriptableObjects in the Unity Editor

@@ -519,7 +519,7 @@ Transform:
   m_GameObject: {fileID: 1498318296}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 1, z: 0, w: 0}
-  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalPosition: {x: 0, y: -3.27, z: 0}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
@@ -593,11 +593,11 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::BattleCreator
   _sideOne:
-  - {fileID: 11400000, guid: 4dbdae34426c5c294bcc0e4f2fc4be2d, type: 2}
-  - {fileID: 11400000, guid: a8017ce2965928e4ca048d4a4549e732, type: 2}
+  - {fileID: 11400000, guid: c106a41dbc058f559b5a651336a54f14, type: 2}
+  - {fileID: 11400000, guid: 317340085edf7b6f29afd1e45ff1911e, type: 2}
   _sideTwo:
-  - {fileID: 11400000, guid: 26614acac5246c840a2a6369aa6dae3c, type: 2}
-  - {fileID: 11400000, guid: 0b30e5260622b6371baf98f90da86247, type: 2}
+  - {fileID: 11400000, guid: e95fef70c3f904d10b1a7688db269f82, type: 2}
+  - {fileID: 11400000, guid: 9ec4b32fd47c89e4e955b5dfe6d946f1, type: 2}
   type: 1
 --- !u!1660057539 &9223372036854775807
 SceneRoots:

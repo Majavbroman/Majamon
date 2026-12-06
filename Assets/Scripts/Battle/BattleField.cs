@@ -7,6 +7,8 @@ public class BattleField : Singleton<BattleField>
 {
   public FieldData Data { get; private set; }
   public FieldSlot[][] Field { get; private set; } = new FieldSlot[2][];
+  [SerializeField] private BattleSlot[] SideOneSlots;
+  [SerializeField] private BattleSlot[] SideTwoSlots;
 
   [NonSerialized] public Dictionary<BattlePokemon, bool> LaggingPokemon = new();
 
@@ -15,8 +17,11 @@ public class BattleField : Singleton<BattleField>
     Field[1] = new FieldSlot[slotsPerSide]; 
 
     for (int i = 0; i < Field.Length; i++){
+      BattleSlot[] graphicsSlots = i == 0 ? SideOneSlots : SideTwoSlots;
       for (int j = 0; j < Field[i].Length; j++){
-        Field[i][j] = new FieldSlot();
+        FieldSlot newSlot = new();
+        Field[i][j] = newSlot;
+        newSlot.GraphicsSlot = graphicsSlots[j];
       }
     }
   }

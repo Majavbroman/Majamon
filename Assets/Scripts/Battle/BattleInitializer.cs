@@ -14,7 +14,9 @@ public static class BattleInitializer{
     for (int i = 0; i < 2; i++){
       BattlePokemon[] side = i == 0 ? data.SideOne : data.SideTwo;
       for (int j = 0; j < slots; j++){
-        field.Field[i][j].Pokemon = side[j];
+        FieldSlot slot = field.Field[i][j];
+        slot.Pokemon = side[j];
+        slot.GraphicsSlot.SetSprite(side[j].BaseData.Sprite);
       }
     }
 
@@ -22,6 +24,18 @@ public static class BattleInitializer{
 
     fieldPokemon = fieldPokemon.GetSpeedOrder(false);
     fieldPokemon.ToList().ForEach(i => Debug.Log(i.BaseData.Name.ToString()));
+
+    for (int i = 0; i < fieldPokemon.Length; i++){
+      var pokemon = fieldPokemon[i];
+
+      if (field.TryGetSlot(pokemon, out var slot)){
+        var fieldSlot = field.Field[slot.side][slot.slot];
+        uint speed = pokemon.GetEffectiveStat(PokemonStat.Speed);
+        int order = i + 1;
+
+        fieldSlot.GraphicsSlot.SetText(pokemon.Types[0], pokemon.Types[1], speed, order);
+      }
+    }
 
     fieldPokemon = fieldPokemon.Reverse().ToArray();
     foreach (var pokemon in fieldPokemon){
