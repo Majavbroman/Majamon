@@ -16,5 +16,6 @@ public enum PokemonType{
   Dragon,
   Dark,
   Steel,
-  Fairy
+  Fairy,
+  Typeless
 }

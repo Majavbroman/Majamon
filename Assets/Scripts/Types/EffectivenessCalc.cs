@@ -22,6 +22,8 @@ public class EffectivenessCalc{
       Displayed = Effectiveness.Regular
     };
 
+    if (_moveType.Equals(PokemonType.Typeless) || _defenderTypes.Length == 0) return moveEffectiveness;
+
     foreach (PokemonType type in _defenderTypes){      
       if (moveEffectiveness.Mult == 0) break;
 
